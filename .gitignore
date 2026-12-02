@@ -1,0 +1,8 @@
+.venv/
+data/
+kernel_out/
+kernel_pull/
+emb_train.npy
+*.pyc
+__pycache__/
+.kaggle/
